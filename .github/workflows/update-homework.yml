@@ -68,6 +68,10 @@ jobs:
           ls -la _site | head -10
 
       - name: 部署到 EdgeOne
+        id: edgeone
+        # 备用站挂掉不能拖垮主流程：页面已经在 GitHub Pages 上了，
+        # 这里失败只降级为警告，不要让后面的关单步骤被跳过。
+        continue-on-error: true
         env:
           EDGEONE_API_TOKEN: ${{ secrets.EDGEONE_API_TOKEN }}
         run: |
@@ -91,6 +95,12 @@ jobs:
           GH_REPO: ${{ github.repository }}
           ISSUE_URL: ${{ github.event.issue.html_url }}
           SITE_URL: https://bertagt.github.io/254511-Notifications/homework.html
+          EO_OUTCOME: ${{ steps.edgeone.outcome }}
         run: |
-          gh issue comment "$ISSUE_URL" --body "✅ 作业已自动发布！约 1 分钟后可查看：$SITE_URL"
+          if [ "$EO_OUTCOME" = "success" ]; then
+            BODY="✅ 作业已自动发布！约 1 分钟后可查看：$SITE_URL"
+          else
+            BODY=$(printf '✅ 作业已自动发布！约 1 分钟后可查看：%s\n\n⚠️ 备用站（EdgeOne）本次部署失败，国内加速线路仍是上一版，主站不受影响。可稍后到 Actions 页面手动重跑「部署到 EdgeOne」。' "$SITE_URL")
+          fi
+          gh issue comment "$ISSUE_URL" --body "$BODY"
           gh issue close "$ISSUE_URL"
