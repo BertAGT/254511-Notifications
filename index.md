@@ -17,6 +17,8 @@ show_banner: true
 
 ## 🏠 最新动态
 
+- **12.3** 第13周作业已更新 → [查看](homework.html)
+
 - **11.28** 第12周作业已更新 → [查看](homework.html)
 
 - **11.19** 第11周作业已更新 → [查看](homework.html)
