@@ -25,7 +25,7 @@ nav: homework
 
 # 📌 长期作业
 
-## 国安作业提交
+## 国安作业
 
 请大家在 <span class="deadline">十六周周末（12.27）22:00</span> 前上传国安作业到网盘。
 https://bhpan-443.e1.buaa.edu.cn/link/AAB21AC286D37F4241B31F7058CE9AE2F3
@@ -34,3 +34,8 @@ https://bhpan-443.e1.buaa.edu.cn/link/AAB21AC286D37F4241B31F7058CE9AE2F3
 <img width="1176" height="658" alt="0" src="assets/img/0bc217875a.png" />
 <img width="1171" height="657" alt="1" src="assets/img/493cb600a9.png" />
 <img width="1162" height="655" alt="2" src="assets/img/4794a42045.png" />
+
+## 心理健康作业
+**提交时间**：12.14-12.25
+**附件**：[北京航空航天大学 2026年秋季《心理健康（3）》课程说明.pdf](https://github.com/user-attachments/files/35798929/2026.3.pdf)[《心理健康（3）》班级团体实践活动资料表+心理X班+专业小班.xlsx](https://github.com/user-attachments/files/35798937/3.%2B.X.%2B.xlsx)
+
