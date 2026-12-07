@@ -37,5 +37,5 @@ https://bhpan-443.e1.buaa.edu.cn/link/AAB21AC286D37F4241B31F7058CE9AE2F3
 
 ## 心理健康作业
 - **提交时间**：12.14-12.25
-- **附件**：[北京航空航天大学 2026年秋季《心理健康（3）》课程说明.pdf](https://github.com/user-attachments/files/35798929/2026.3.pdf)[《心理健康（3）》班级团体实践活动资料表+心理X班+专业小班.xlsx](https://github.com/user-attachments/files/35798937/3.%2B.X.%2B.xlsx)
+- **附件**：[北京航空航天大学 2026年秋季《心理健康（3）》课程说明.pdf](files/a346432615.pdf)[《心理健康（3）》班级团体实践活动资料表+心理X班+专业小班.xlsx](files/cc75f713c1.xlsx)
 
