@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-11",
   "generator": "tools/backfill_homework.py",
   "source": "github.com/bertagt/254511-Notifications issues",
   "season": "2026-fall",
-  "weeks_count": 10,
-  "items_count": 51,
+  "weeks_count": 11,
+  "items_count": 56,
   "courses": [
     {
       "id": "basic-medical-experiment",
@@ -801,6 +801,72 @@
           "course_id": "basic-biomechanics",
           "course_name": "基础生物力学",
           "task": "第三次实验报告",
+          "due": {
+            "kind": "none",
+            "raw": ""
+          }
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "label": "26秋 第 14 周",
+      "season": "2026-fall",
+      "published": "2026-12-11",
+      "notes": "生物力学考试范围：不考绪论、所有引言部分、第七章ECMO部分、第八章、第九章；计算题参考习题和例题；带计算器",
+      "items": [
+        {
+          "course": "概率统计B",
+          "course_id": "probability-statistics-b",
+          "course_name": "概率统计B",
+          "task": "习题7.2：1、2、3、4、5、6；习题7.3：1、2、3、5、6、7、11、13",
+          "due": {
+            "kind": "absolute",
+            "raw": "12.15 23:59",
+            "date": "2026-12-15",
+            "time": "23:59",
+            "note": null
+          }
+        },
+        {
+          "course": "普通物理学",
+          "course_id": "general-physics",
+          "course_name": "普通物理学",
+          "task": "习题 第13章2、4、7、9、12、14、16、19、20",
+          "due": {
+            "kind": "none",
+            "raw": ""
+          }
+        },
+        {
+          "course": "电路分析",
+          "course_id": "circuit-analysis",
+          "course_name": "电路分析与医学电子系统",
+          "task": "第十四周实验报告、期末pre",
+          "due": {
+            "kind": "relative_week",
+            "raw": "第十六周课前",
+            "week": 16,
+            "weeks": [
+              16
+            ]
+          }
+        },
+        {
+          "course": "生物力学",
+          "course_id": "basic-biomechanics",
+          "course_name": "基础生物力学",
+          "task": "第十四周实验报告",
+          "due": {
+            "kind": "text",
+            "raw": "上交四次实验报告 12.20"
+          }
+        },
+        {
+          "course": "基础医学实验",
+          "course_id": "basic-medical-experiment",
+          "course_name": "基础医学实验",
+          "task": "第十周实验报告",
           "due": {
             "kind": "none",
             "raw": ""
