@@ -16,7 +16,7 @@ nav: homework
 | 普通物理学 | 习题 第13章2、4、7、9、12、14、16、19、20 | <span class="tbd">以老师通知为准</span> |
 | 电路分析 | 第十四周实验报告、期末pre | <span class="deadline">第十六周课前</span> |
 | 生物力学 | 第十四周实验报告 | <span class="deadline">上交四次实验报告 12.20</span> |
-| 基础医学实验 | 第十周实验报告 | <span class="tbd">以老师通知为准</span> |
+| 毛概 | 阅读报告 | <span class="deadline">第十五周课前</span> |
 
 ---
 
